@@ -45,16 +45,16 @@ I also kept circling back to the idea of a full AI productivity tutorial. It kee
 
 = A Year Review from Mastodon Posts
 
-#link("https://tessarinseve.pythonanywhere.com/nws/2025-03-15.wiki.html")[Mastodon RSS feed was my first idea,] public activity could be taken from Mastodon posts filtered by year, and  #link("https://sevehub.github.io/blog/")[public blog posts for the same year]. They could show what was communicated externally, and what was formally published.
+2026's activity can be taken from #link("https://tessarinseve.pythonanywhere.com/nws/2025-03-15.wiki.html")[Mastodon RSS feed] filtered by year, and  #link("https://sevehub.github.io/blog/")[public blog posts for the same year]. They could show what was communicated externally, and what was formally published.
 
-Unfortunately it did not work out, user's feed on the Vivaldi instance, only reaches back about two months. The Mastodon API has no such limit, so I used it instead. On Vivaldi Social I opened Preferences, then Development, and created a new application named year-review. I gave it read access only, since nothing in this job needs to write. The page for the application shows an access token, which works like a password.
+Unfortunately user's feed on the Vivaldi instance (#link("https://social.vivaldi.net/@sevepy.rss")[@sevepy@vivaldi.net]) only reaches back about two months. The Mastodon API has no such limit.  On Vivaldi Social I opened Preferences, then Development, and created a new application named year-review. I gave it read access only, since nothing in this job needs to write. The page for the application shows an access token, which works like a password.
 
-The collecting itself is done by a small Python script. It looks up the account, asks for 40 posts at a time, leaves out replies and boosts, and keeps reading back until it reaches posts older than the chosen year. The posts are then grouped by ISO week and written to one JSON file. A single command in a Bash console produced review-2026.json. The file holds only public post data and no token, so it can be handed to Claude safely.
+The collecting itself is done by a small Python script. It looks up the account, asks for 40 posts at a time, leaves out replies and boosts, and keeps reading back until it reaches posts older than the chosen year. The posts are then grouped by ISO week and written to one JSON file: review-2026.json. 
 
-= How Claude read the file
+== How Claude read the file
 
 
-Claude read the file review-2026.json. First, it checked every post date against its ISO week, which produced no mismatches. The 31 December 2025 post belongs to W01 of 2026. It then read the full text of all posts and re-read the longer ones that had been truncated. Each post was classified as done, mentioned only, or skip, and the posts were grouped by project across weeks. Empty weeks were noted, and the current ISO week, W51, was set as the last week counted. The review was then written from those groups, with ISO weeks cited inline and exact figures used only where a post states them. The first output was a full six-paragraph review, which was later shortened. The condensed two-paragraph version.
+Finally, I uploaded review-2026.json to Claude desktop. First, it checked every post date against its ISO week, which produced no mismatches. The 31 December 2025 post belongs to W01 of 2026. Each post was then classified as done, mentioned only, or skip, and the posts were grouped by project across weeks. Empty weeks were noted, and the current ISO week, W51, was set as the last week counted. The review was ultimately written from those groups, with ISO weeks cited inline and exact figures used only where a post states them. The first output was a full six-paragraph review, which was later shortened to a condensed two-paragraph version.
 
 
 == The prompt
@@ -80,7 +80,7 @@ The prompt was:
 ]
 == The result
 
-The output, in its condensed form, was:
+The summarized review produced by Claude was:
 
 #quote(block: true)[
   The year starts with talk and shifts to building. W01 to W12 consist mostly of affiliate ads, polls and opinions, and W04 (8 posts) is the busiest early week with almost no finished work. The first real work appears in W13 to W16: an experimental AR sketching web app, the PaperStack Pro site and a web app paired with the Weekly Planner Notebook. The turning point is W27 and W28, with a Typst and PowerShell blog, a CSV flashcard app and a web app that exports weekly tasks to Obsidian. The Substack arc runs from the announced move in W21 to criticism in W28 and a static-site replacement in W33. W33 is the peak week, with the blog rebuild, a vim9script migration and the release of Neon Vim Gym. Late in the year, Vim becomes the main subject, Obsidian replaces Logseq (decided in W42), and Minivim reaches 1,315 lines in W45. The longest-running subject is paper notebooks and index cards, from W03 to W51.
@@ -88,7 +88,7 @@ The output, in its condensed form, was:
 
 = Approach to the 2027 Review
 
-The 2026 review was mostly assembled retrospectively from entires in the #link("https://a.co/d/0hY2P8PZ")[weekly planner notebook]. That method produced a usable result, but it depended heavily on recall. For 2027, I would like to let the year generate its own record, so that the review in December is just a matter of reading and analysis.
+The 2026 review was mostly assembled retrospectively from entries in the #link("https://a.co/d/0hY2P8PZ")[weekly planner notebook] and posts on Mastodon . That method produced a usable result, but it depended heavily on recall and external APIs. For 2027, I would like to let the year generate its own record, so that the review in December is just a matter of reading and analysis.
 
 The most natural foundation is a practice already in place. Most work with Claude concludes with #link("https://sevehub.github.io/blog/2026W42_drift-free-obsidian-vault-architecture.html")[a summary card], stored in Obsidian. Aggregated by week, these cards could form a lightweight tally of what was worked on and how far each project progressed. 
 
