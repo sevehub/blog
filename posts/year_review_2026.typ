@@ -26,7 +26,7 @@ Quieter, but just as important, was the AI layer. #link("https://www.amazon.com/
 
 = The spread behind the work
 
-Most of this year's projects lived on a single spread of #link("https://a.co/d/0dXHDi5o")[the index card notebook]. Each spread is a simplify "Kanban board"" with four quadrants, two to a page. The left page holds **Todo** above **Doing**, and the right page holds **In Use** above **Done** (shown below). A project starts on the left and moves across to the right as it proves itself.
+Most of this year's projects lived on a single spread of #link("https://a.co/d/0dXHDi5o")[the index card notebook]. Each spread is a simplify "Kanban board"" with four quadrants, two to a page. The left page holds *Todo* above *Doing*, and the right page holds *In Use* above *Done* (shown below). A project starts on the left and moves across to the right as it proves itself.
 
 #image("Figures/kanban_vimplum.svg")
 
@@ -45,7 +45,7 @@ I also kept circling back to the idea of a full AI productivity tutorial. It kee
 
 = A Year Review from Mastodon Posts
 
-#link("https://tessarinseve.pythonanywhere.com/nws/2025-03-15.wiki.html")[Mastodon RSS feed was my first idea,] public activity could be taken from Mastodon posts filtered by year], and  #link("https://sevehub.github.io/blog/")[public blog posts for the same year]. They could show what was communicated externally, and what was formally published.
+#link("https://tessarinseve.pythonanywhere.com/nws/2025-03-15.wiki.html")[Mastodon RSS feed was my first idea,] public activity could be taken from Mastodon posts filtered by year, and  #link("https://sevehub.github.io/blog/")[public blog posts for the same year]. They could show what was communicated externally, and what was formally published.
 
 Unfortunately it did not work out, user's feed on the Vivaldi instance, only reaches back about two months. The Mastodon API has no such limit, so I used it instead. On Vivaldi Social I opened Preferences, then Development, and created a new application named year-review. I gave it read access only, since nothing in this job needs to write. The page for the application shows an access token, which works like a password.
 
