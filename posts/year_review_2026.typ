@@ -1,7 +1,7 @@
 #import "/libs/website.typ": article
 #show: article.with(
   title: "Year Review 2026",
-  subtile: "A personal look back at 2026: the tools built, the lessons learned and the goals for 2027.",
+  subtitle: "A personal look back at 2026: the tools built, the lessons learned and the goals for 2027.",
   author: "SEVETECH",
   date: datetime(year: 2026, month: 12, day: 16),
   keywords: ("year review", "goals"),
