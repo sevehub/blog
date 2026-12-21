@@ -16,7 +16,7 @@ AI can help analyze those notes by sorting and comparing information across the 
 
 = Highlights
 
-The #link("https://tessarinseve.pythonanywhere.com/vimhomegym/")[Vim side of things grew more than I expected]. What began as a way to edit and run scripts comfortably on Windows #linl("https://github.com/sevehub/minivim")[turned into a small editor of its own], with a terminal pane built in. I am  still weighing whether to continue developing it, since the cost of maintaining this project is expected to be substantial. 
+The #link("https://tessarinseve.pythonanywhere.com/vimhomegym/")[Vim side of things grew more than I expected]. What began as a way to edit and run scripts comfortably on Windows #link("https://github.com/sevehub/minivim")[turned into a small editor of its own], with a terminal pane built in. I am  still weighing whether to continue developing it, since the cost of maintaining this project is expected to be substantial. 
 
 In parallel, I’ve created a set of Vim9script plugins for Bram's original Vim. This work updates my entire Vim configuration and its plugins to Vim9script. We now have a plugin for compiling documents from inside Vim, a keystroke overlay, and an #link("https://sites.google.com/view/paperstackpro/home/games")[onboarding page (Vim Homegym)]. None of this was planned as an ecosystem, but by autumn, it felt like one, and it provides a useful technical backbone.
 
