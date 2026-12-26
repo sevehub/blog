@@ -9,10 +9,9 @@
 
 
 = Year Review 2026
+As ISO year 2026, with its 53 weeks—comes to a close, I’m taking a little time to look back. What did I start, finish, or put on hold? What kept coming up, and what got lost in the shuffle?
 
-This blog post explores how methodical note-taking makes year-end reviews more useful. Dated, consistent notes help you see what you started, completed, or put on hold, and reveal patterns that are easy to miss when relying on memory alone. They also give next year’s goals a clearer foundation in evidence.
-
-AI can help analyze those notes by sorting and comparing information across the year, especially when your files use a consistent structure or shared key, such as ISO week. You can then check its findings, correct anything it gets wrong, and decide what matters. Reviewing 2026 provides a starting point for making future year-end reviews easier.
+From the Vim editor to digital extensions of paper notebooks, this review revisits the projects and ideas that shaped my year. I’m piecing it together from the trail of posts I left on Mastodon, with a little help from AI: a way to see what I built, what I learned, and where the year’s threads led.
 
 = Highlights
 
@@ -47,7 +46,7 @@ I also kept circling back to the idea of a full AI productivity tutorial. It kee
 
 2026's activity can be taken from #link("https://tessarinseve.pythonanywhere.com/nws/2025-03-15.wiki.html")[Mastodon RSS feed] filtered by year, and  #link("https://sevehub.github.io/blog/")[public blog posts for the same year]. They could show what was communicated externally, and what was formally published.
 
-Unfortunately user's feed on the (#link("https://social.vivaldi.net/@sevepy.rss")[Vivaldi instance]) only reaches back about two months. The Mastodon API has no such limit.  On Vivaldi Social I opened Preferences, then Development, and created a new application named year-review. I gave it read access only, since nothing in this job needs to write. The page for the application shows an access token, which works like a password.
+Unfortunately user's feed on the #link("https://social.vivaldi.net/@sevepy.rss")[Vivaldi instance] only reaches back about two months. The Mastodon API has no such limit.  On Vivaldi Social I opened Preferences, then Development, and created a new application named year-review. I gave it read access only, since nothing in this job needs to write. The page for the application shows an access token, which works like a password.
 
 The collecting itself is done by a small Python script. It looks up the account, asks for 40 posts at a time, leaves out replies and boosts, and keeps reading back until it reaches posts older than the chosen year. The posts are then grouped by ISO week and written to one JSON file: review-2026.json. 
 

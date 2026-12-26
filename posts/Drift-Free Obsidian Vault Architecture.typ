@@ -63,8 +63,7 @@ separate application from the cards saved after each chat. The tally is
 pasted into one note per ISO week. The core Daily notes plugin can
 create these notes when its date format is set to `GGGG-[W]WW`, where
 `GGGG` is the ISO week-year and `WW` the zero-padded ISO week number,
-which yields file names such as `2026-W42.md`. The first request in a
-week creates the note from a template, and later requests open the same
+which yields file names such as `2026-W42.md`. The first request (Open today’s daily note) in a week creates the note from a template, and later requests open the same
 file. Below, you find an example of such tally.
 
 #image("Figures/Pasted image 20261015125532.png")
