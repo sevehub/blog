@@ -9,7 +9,7 @@
 
 
 = Year Review 2026
-As ISO year 2026, with its 53 weeks—comes to a close, I’m taking a little time to look back. What did I start, finish, or put on hold? What kept coming up, and what got lost in the shuffle?
+As ISO year 2026, with its 53 weeks comes to a close, I’m taking a little time to look back. What did I start, finish, or put on hold? What kept coming up, and what got lost in the shuffle?
 
 From the Vim editor to digital extensions of paper notebooks, this review revisits the projects and ideas that shaped my year. I’m piecing it together from the trail of posts I left on Mastodon, with a little help from AI: a way to see what I built, what I learned, and where the year’s threads led.
 
